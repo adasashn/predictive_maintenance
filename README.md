@@ -40,19 +40,6 @@ Predicting machine failures from sensor readings (air/process temperature, rotat
 - **Model selection** uses cross-validated PR-AUC on the training split only.
 - **Label quirks:** some rows have several failure modes at once; for the multi-class task a fixed priority (TWF > HDF > PWF > OSF) is used. `RNF` is random by construction and cannot be predicted; it is grouped into `Other` together with unlabelled failures.
 
-## Results
-
-Run the script and paste your numbers here (`outputs/results_binary.csv`).
-
-| Model | CV PR-AUC | Test PR-AUC | Test Recall | Test Precision | Test F1 |
-|---|---|---|---|---|---|
-| Logistic Regression (class weight) | | | | | |
-| Random Forest (class weight) | | | | | |
-| XGBoost (baseline) | | | | | |
-| XGBoost (scale_pos_weight) | | | | | |
-| XGBoost (SMOTE) | | | | | |
-
-Figures are written to `outputs/figures/`: `pr_curves.png`, `confusion_matrix_binary.png`, `shap_beeswarm.png`, `shap_bar.png`, `shap_class_*.png`, etc.
 
 ### How to read the SHAP output
 
